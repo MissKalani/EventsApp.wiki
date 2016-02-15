@@ -1,3 +1,4 @@
+![](http://1.bp.blogspot.com/_gPFjq9ngt4o/S7u5zkINjzI/AAAAAAAAAC4/9U0hDpMgsFM/s1600/jack-russell-valp.jpg)
 
 Modellen vi använder är ASP .NET MVC. För datahantering använder vi Entity Framework och Code First för databas uppdatering. Vi använder Dynamic Bundles för hantering av vår styling components såsom html, css, javascript, jquery, bootstrap.
 
